@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# No data in this repository. Data and checkpoints are listed with md5 in CHECKSUMS.md.
+# ---------------------------------------------------------------------------
+
+# Checkpoints and arrays
+*.pt
+*.pth
+*.npz
+*.npy
+*.h5
+*.hdf5
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Tables and logs
+*.csv
+*.log
+*.jsonl
+
+# Local data, run outputs and evaluation json (all under these folders)
+anchor points/
+aeolus_*/
+cfd_data/
+inputs/
+
+# Figure-script inputs built from data (see README.md, "Figures and paper")
+paper/cfd_table.json
+paper/figs/fig3_data.json
+paper/figs/*.png
+
+# LaTeX build products
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
+paper/aeolus_cf_pinn.pdf
+paper/new-aiaa-local.cls
+
+# Python and tooling caches
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local tooling / notes
+aeolus/
+
+# CAD spec kept private
+Aeolus_CAD_D1_Airfoil_Cross_Section.pdf

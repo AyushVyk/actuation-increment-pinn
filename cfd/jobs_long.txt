@@ -1,0 +1,4 @@
+# bundle7: two new fresh held-out points (DC 0.0275, 0.085), 450k, alpha 5 deg, coarse mesh, maxCo 8, A_nd 2.634, branched from the baseline at t = 14.
+# name                     Re      aoa  F+    DC     A_nd   restart   avg_start
+act_450k_a5_F1_DC00275_L   450000  5    1     0.0275 2.634  base14    20
+act_450k_a5_F1_DC0085_L    450000  5    1     0.085  2.634  base14    20
